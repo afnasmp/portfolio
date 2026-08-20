@@ -5,18 +5,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
-  /* ── Color Palette (Light Mode) ── */
-  --clr-navy-900: #0a1628;
-  --clr-navy-800: #0f2140;
-  --clr-navy-700: #152d54;
-  --clr-navy-600: #1b3a6b;
-  --clr-navy-500: #234b8a;
-  --clr-teal-500: #0d9488;
-  --clr-teal-400: #14b8a6;
-  --clr-teal-300: #5eead4;
-  --clr-teal-200: #99f6e4;
-  --clr-gold-400: #f59e0b;
-  --clr-gold-300: #fbbf24;
+  /* ── Color Palette (Radiation Theme) ── */
+  --clr-navy-900: #09090b;
+  --clr-navy-800: #18181b;
+  --clr-navy-700: #27272a;
+  --clr-navy-600: #3f3f46;
+  --clr-navy-500: #52525b;
+  --clr-teal-500: #eab308; /* Radiation Yellow */
+  --clr-teal-400: #facc15;
+  --clr-teal-300: #fde047;
+  --clr-teal-200: #fef08a;
+  --clr-gold-400: #d946ef; /* Magenta / Medical */
+  --clr-gold-300: #e879f9;
 
   /* ── Semantic Colors ── */
   --bg-primary: #f8fafc;
@@ -25,7 +25,7 @@
   --bg-card: #ffffff;
   --bg-card-hover: #f8fafc;
   --bg-nav: rgba(255, 255, 255, 0.85);
-  --bg-hero-gradient: linear-gradient(160deg, #0a1628 0%, #152d54 40%, #1b3a6b 70%, #0d9488 100%);
+  --bg-hero-gradient: linear-gradient(160deg, #09090b 0%, #18181b 40%, #27272a 70%, #eab308 100%);
   --bg-code: #f1f5f9;
 
   --text-primary: #0f172a;
@@ -33,7 +33,7 @@
   --text-tertiary: #94a3b8;
   --text-accent: #0d9488;
   --text-on-dark: #f1f5f9;
-  --text-on-accent: #ffffff;
+  --text-on-accent: #09090b;
 
   --border-primary: #e2e8f0;
   --border-subtle: #f1f5f9;
@@ -43,8 +43,8 @@
   --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
   --shadow-lg: 0 12px 40px rgba(15, 23, 42, 0.08);
   --shadow-xl: 0 20px 60px rgba(15, 23, 42, 0.1);
-  --shadow-glow: 0 0 30px rgba(13, 148, 136, 0.15);
-  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 6px 24px rgba(15, 23, 42, 0.04);
+  --shadow-glow: 0 0 30px rgba(234, 179, 8, 0.15);
+  --shadow-card: 0 1px 3px rgba(9, 9, 11, 0.04), 0 6px 24px rgba(9, 9, 11, 0.04);
 
   /* ── Typography ── */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -98,32 +98,32 @@
    ═══════════════════════════════════════════════════════ */
 
 [data-theme="dark"] {
-  --bg-primary: #0a1628;
-  --bg-secondary: #0f2140;
-  --bg-tertiary: #152d54;
-  --bg-card: #0f2140;
-  --bg-card-hover: #152d54;
-  --bg-nav: rgba(10, 22, 40, 0.9);
-  --bg-hero-gradient: linear-gradient(160deg, #050d1a 0%, #0a1628 40%, #0f2140 70%, #0a3d38 100%);
-  --bg-code: #152d54;
+  --bg-primary: #09090b;
+  --bg-secondary: #18181b;
+  --bg-tertiary: #27272a;
+  --bg-card: #18181b;
+  --bg-card-hover: #27272a;
+  --bg-nav: rgba(9, 9, 11, 0.9);
+  --bg-hero-gradient: linear-gradient(160deg, #050505 0%, #09090b 40%, #18181b 70%, #422006 100%);
+  --bg-code: #27272a;
 
-  --text-primary: #e2e8f0;
-  --text-secondary: #94a3b8;
-  --text-tertiary: #64748b;
-  --text-accent: #14b8a6;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #71717a;
+  --text-accent: #facc15;
 
-  --border-primary: #1e3a5f;
-  --border-subtle: #152d54;
-  --border-accent: #14b8a6;
+  --border-primary: #3f3f46;
+  --border-subtle: #27272a;
+  --border-accent: #facc15;
 
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.25);
-  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.3);
-  --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.35);
-  --shadow-glow: 0 0 40px rgba(20, 184, 166, 0.12);
-  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.2), 0 6px 24px rgba(0, 0, 0, 0.15);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.6);
+  --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.7);
+  --shadow-glow: 0 0 40px rgba(250, 204, 21, 0.12);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.4), 0 6px 24px rgba(0, 0, 0, 0.3);
 
-  --timeline-line-color: #1e3a5f;
+  --timeline-line-color: #3f3f46;
 }
 
 /* ═══════════════════════════════════════════════════════
